@@ -1,0 +1,13 @@
+name: Feature / Dossier Proposal
+description: Suggest new element entry, supplementary data, card style or visualization
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Describe the thing you want added or improved for the element dossier.
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+    validations:
+      required: true
