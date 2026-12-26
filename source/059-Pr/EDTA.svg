@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_1" data-name="图层_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 202.59 120.68">
+  <!-- Generator: Adobe Illustrator 30.0.0, SVG Export Plug-In . SVG Version: 2.1.1 Build 123)  -->
+  <defs>
+    <style>
+      .st0, .st1, .st2 {
+        font-family: STIXTwoText-Regular, 'STIX Two Text';
+        font-size: 12.29px;
+      }
+
+      .st0, .st2 {
+        fill: #ff0d0d;
+      }
+
+      .st3, .st1, .st2 {
+        isolation: isolate;
+      }
+
+      .st1 {
+        fill: #304ff7;
+      }
+    </style>
+  </defs>
+  <g class="st3">
+    <text class="st1" transform="translate(57.12 69.26)"><tspan x="0" y="0">N</tspan></text>
+  </g>
+  <polygon points="66.83 60.74 85.69 49.85 85.69 50.49 85.69 51.14 67.39 61.7 67.11 61.22 66.83 60.74"/>
+  <polygon points="85.69 49.85 109.82 63.78 109.82 64.43 109.82 65.07 85.69 51.14 85.69 50.49 85.69 49.85"/>
+  <polygon points="109.82 63.78 128.12 53.22 128.4 53.7 128.68 54.18 109.82 65.07 109.82 64.43 109.82 63.78"/>
+  <g class="st3">
+    <text class="st1" transform="translate(129.52 55.33)"><tspan x="0" y="0">N</tspan></text>
+  </g>
+  <polygon points="139.78 53.22 158.08 63.78 158.08 64.43 158.08 65.07 139.22 54.18 139.5 53.7 139.78 53.22"/>
+  <polygon points="133.39 44.4 133.38 22.31 133.94 22.63 134.5 22.95 134.51 44.4 133.95 44.4 133.39 44.4"/>
+  <polygon points="55.73 61.7 37.43 51.14 37.43 50.49 37.43 49.85 56.29 60.74 56.01 61.22 55.73 61.7"/>
+  <polygon points="62.12 70.52 62.13 92.61 61.57 92.29 61.01 91.97 61 70.52 61.56 70.52 62.12 70.52"/>
+  <polygon points="37.43 51.14 19.13 61.7 18.85 61.22 18.57 60.74 37.43 49.85 37.43 50.49 37.43 51.14"/>
+  <g class="st3">
+    <text class="st2" transform="translate(8.86 69.26)"><tspan x="0" y="0">O</tspan></text>
+    <text class="st0" transform="translate(17.92 65.17) scale(.58)"><tspan x="0" y="0">–</tspan></text>
+  </g>
+  <polygon points="158.08 63.78 176.39 53.22 176.66 53.7 176.94 54.18 158.08 65.07 158.08 64.43 158.08 63.78"/>
+  <g class="st3">
+    <text class="st2" transform="translate(177.78 55.33)"><tspan x="0" y="0">O</tspan></text>
+    <text class="st0" transform="translate(186.83 51.24) scale(.58)"><tspan x="0" y="0">–</tspan></text>
+  </g>
+  <g class="st3">
+    <text class="st2" transform="translate(105.37 13.54)"><tspan x="0" y="0">O</tspan></text>
+  </g>
+  <g class="st3">
+    <text class="st2" transform="translate(153.63 13.51)"><tspan x="0" y="0">O</tspan></text>
+    <text class="st0" transform="translate(162.68 9.42) scale(.58)"><tspan x="0" y="0">–</tspan></text>
+  </g>
+  <polygon points="160.31 63.46 160.32 86.19 159.76 86.19 159.21 86.19 159.2 63.46 159.76 63.46 160.31 63.46"/>
+  <polygon points="156.97 63.46 156.98 86.19 156.42 86.19 155.86 86.19 155.85 63.46 156.41 63.46 156.97 63.46"/>
+  <g class="st3">
+    <text class="st2" transform="translate(153.66 97.12)"><tspan x="0" y="0">O</tspan></text>
+  </g>
+  <polygon points="35.2 51.46 35.19 28.73 35.75 28.73 36.31 28.73 36.31 51.46 35.76 51.46 35.2 51.46"/>
+  <polygon points="38.54 51.46 38.53 28.73 39.09 28.73 39.65 28.73 39.66 51.46 39.1 51.46 38.54 51.46"/>
+  <g class="st3">
+    <text class="st2" transform="translate(32.98 27.46)"><tspan x="0" y="0">O</tspan></text>
+  </g>
+  <polygon points="133.38 22.31 152.23 11.41 152.51 11.89 152.79 12.37 134.5 22.95 133.94 22.63 133.38 22.31"/>
+  <polygon points="133.66 25.04 114.24 13.84 114.52 13.36 114.8 12.87 134.22 24.08 133.94 24.56 133.66 25.04"/>
+  <polygon points="135.33 22.15 115.91 10.94 116.19 10.46 116.47 9.98 135.89 21.18 135.61 21.66 135.33 22.15"/>
+  <polygon points="62.13 92.61 43.28 103.51 43 103.03 42.72 102.55 61.01 91.97 61.57 92.29 62.13 92.61"/>
+  <g class="st3">
+    <text class="st2" transform="translate(33.01 111.07)"><tspan x="0" y="0">O</tspan></text>
+    <text class="st0" transform="translate(42.07 106.98) scale(.58)"><tspan x="0" y="0">–</tspan></text>
+  </g>
+  <polygon points="61.85 89.88 81.27 101.08 80.99 101.56 80.71 102.04 61.29 90.84 61.57 90.36 61.85 89.88"/>
+  <polygon points="60.18 92.77 79.6 103.98 79.32 104.46 79.04 104.94 59.62 93.74 59.9 93.26 60.18 92.77"/>
+  <g class="st3">
+    <text class="st2" transform="translate(81.27 111.05)"><tspan x="0" y="0">O</tspan></text>
+  </g>
+</svg>
